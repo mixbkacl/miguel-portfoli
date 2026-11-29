@@ -1,1 +1,193 @@
-<p>hero works!</p>
+<section class="hero">
+  <div class="hero-background"></div>
+
+  <div class="container hero-container">
+
+    <!-- Presentación -->
+    <div class="hero-content">
+
+      <div class="availability">
+        <span class="status-dot"></span>
+        Desarrollador de software
+      </div>
+
+      <p class="hero-intro">HOLA, SOY</p>
+
+      <h1>
+        Miguel
+        <span class="text-gradient">Terrazas.</span>
+      </h1>
+
+      <h2>
+        Full Stack
+        <span>Developer</span>
+      </h2>
+
+      <p class="hero-description">
+        Desarrollo soluciones de software que conectan tecnología,
+        funcionalidad y rendimiento.
+
+        Especializado en aplicaciones empresariales, desarrollo
+        backend, frontend e infraestructura tecnológica.
+      </p>
+
+      <div class="hero-technologies">
+        @for (tech of technologies; track tech) {
+        <span class="tech-tag">{{ tech }}</span>
+        }
+      </div>
+
+      <div class="hero-actions">
+
+        <a href="#proyectos" class="btn-primary">
+          Explorar proyectos
+          <span>↗</span>
+        </a>
+
+        <a href="#contacto" class="btn-secondary">
+          Contactarme
+        </a>
+
+      </div>
+
+      <div class="hero-social">
+
+        <a href="https://github.com/mixbkacl" target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+
+        <span class="social-divider"></span>
+
+        <span>Desarrollo de software · México</span>
+
+      </div>
+
+    </div>
+
+    <!-- Panel tecnológico -->
+    <div class="hero-visual">
+
+      <div class="visual-glow"></div>
+
+      <div class="code-window">
+
+        <div class="window-header">
+
+          <div class="window-controls">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <span class="window-title">developer.ts</span>
+
+          <span class="window-status">● ONLINE</span>
+
+        </div>
+
+        <div class="code-content">
+
+          <div class="code-line">
+            <span class="line-number">01</span>
+            <span class="code-purple">const</span>
+            <span class="code-blue"> developer</span>
+            =
+            <span class="code-yellow">{{ '{' }}</span>
+          </div>
+
+          <div class="code-line indent">
+            <span class="line-number">02</span>
+            <span class="code-blue">name:</span>
+            <span class="code-green">'Miguel Terrazas'</span>,
+          </div>
+
+          <div class="code-line indent">
+            <span class="line-number">03</span>
+            <span class="code-blue">role:</span>
+            <span class="code-green">'Full Stack Developer'</span>,
+          </div>
+
+          <div class="code-line indent">
+            <span class="line-number">04</span>
+            <span class="code-blue">backend:</span>
+            <span class="code-green">'Java / Spring Boot'</span>,
+          </div>
+
+          <div class="code-line indent">
+            <span class="line-number">05</span>
+            <span class="code-blue">frontend:</span>
+            <span class="code-green">'Angular / TypeScript'</span>,
+          </div>
+
+          <div class="code-line indent">
+            <span class="line-number">06</span>
+            <span class="code-blue">database:</span>
+            <span class="code-green">'PostgreSQL'</span>,
+          </div>
+
+          <div class="code-line indent">
+            <span class="line-number">07</span>
+            <span class="code-blue">devops:</span>
+            <span class="code-green">'Docker / Jenkins'</span>
+          </div>
+
+          <div class="code-line">
+            <span class="line-number">08</span>
+            <span class="code-yellow">{{ '}' }};</span>
+          </div>
+
+          <div class="code-separator"></div>
+
+          <div class="code-line">
+            <span class="line-number">09</span>
+            <span class="code-purple">function</span>
+            <span class="code-yellow"> buildSolutions</span>() {{ '{' }}
+          </div>
+
+          <div class="code-line indent">
+            <span class="line-number">10</span>
+            <span class="code-purple">return</span>
+            <span class="code-green">'Innovation + Code'</span>;
+          </div>
+
+          <div class="code-line">
+            <span class="line-number">11</span>
+            {{ '}' }}
+          </div>
+
+        </div>
+
+        <div class="window-footer">
+          <span>TypeScript</span>
+          <span>UTF-8</span>
+          <span>● Ready</span>
+        </div>
+
+      </div>
+
+      <div class="floating-card card-top">
+        <span class="floating-icon">⌘</span>
+        <div>
+          <strong>Full Stack</strong>
+          <small>Backend + Frontend</small>
+        </div>
+      </div>
+
+      <div class="floating-card card-bottom">
+        <span class="floating-icon">⚡</span>
+        <div>
+          <strong>Problem Solver</strong>
+          <small>Building real solutions</small>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="hero-scroll">
+    <span></span>
+    Desliza para explorar
+  </div>
+
+</section>

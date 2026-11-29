@@ -1,1 +1,41 @@
-<p>navbar works!</p>
+<header class="navbar">
+  <div class="nav-container">
+
+    <a href="#inicio" class="logo" (click)="closeMenu()">
+      MT<span>.</span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      (click)="toggleMenu()"
+      aria-label="Abrir menú"
+      [attr.aria-expanded]="menuOpen">
+
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav [class.active]="menuOpen">
+      <a href="#inicio" (click)="closeMenu()">Inicio</a>
+      <a href="#sobre-mi" (click)="closeMenu()">Sobre mí</a>
+      <a href="#habilidades" (click)="closeMenu()">Habilidades</a>
+      <a href="#experiencia" (click)="closeMenu()">Experiencia</a>
+      <a href="#proyectos" (click)="closeMenu()">Proyectos</a>
+
+      <a
+        href="#contacto"
+        class="contact-link"
+        (click)="closeMenu()">
+        Contacto <span>↗</span>
+      </a>
+    </nav>
+
+    <div class="language">
+      <span class="selected">ES</span>
+      <span class="separator">/</span>
+      <span>EN</span>
+    </div>
+
+  </div>
+</header>
