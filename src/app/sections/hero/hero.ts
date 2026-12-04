@@ -8,7 +8,6 @@ import { Component } from '@angular/core';
   styleUrl: './hero.css'
 })
 export class Hero {
-
   readonly technologies = [
     'Java',
     'Spring Boot',
@@ -17,5 +16,4 @@ export class Hero {
     'PostgreSQL',
     'Docker'
   ];
-
 }

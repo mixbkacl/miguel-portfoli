@@ -1,1 +1,114 @@
-<p>about works!</p>
+<section class="section about" id="sobre-mi">
+
+  <div class="container">
+
+    <div class="about-header">
+      <span class="section-label">01 / SOBRE MÍ</span>
+
+      <h2 class="section-title">
+        Convirtiendo ideas en
+        <span class="text-gradient">soluciones tecnológicas.</span>
+      </h2>
+
+      <p class="about-subtitle">
+        Desarrollo de software, pensamiento lógico y soluciones
+        orientadas a las necesidades reales de cada proyecto.
+      </p>
+    </div>
+
+    <div class="about-layout">
+
+      <!-- Descripción personal -->
+      <div class="about-description">
+
+        <div class="about-card">
+
+          <div class="card-indicator">
+            <span></span>
+            PERFIL PROFESIONAL
+          </div>
+
+          <h3>
+            Hola, soy Miguel Angel.
+          </h3>
+
+          <p>
+            Soy desarrollador de software especializado en la
+            construcción de aplicaciones web empresariales.
+          </p>
+
+          <p>
+            He participado en el desarrollo y mantenimiento de
+            sistemas de gestión catastral y administrativa,
+            trabajando en módulos funcionales, integración de
+            servicios, lógica de negocio y consultas a bases de datos.
+          </p>
+
+          <p>
+            Mi experiencia combina desarrollo backend con Java
+            y Spring Boot, frontend con Angular y administración
+            de bases de datos PostgreSQL.
+          </p>
+
+          <p>
+            También trabajo con herramientas como Docker,
+            Jenkins y Linux para gestionar entornos y despliegues
+            de aplicaciones.
+          </p>
+
+          <p>
+            Me gusta aprender nuevas tecnologías, resolver
+            problemas complejos y construir soluciones que
+            aporten valor.
+          </p>
+
+          <div class="about-signature">
+            <span class="signature-line"></span>
+            <span>Desarrollador de software · México</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Especialidades -->
+      <div class="about-strengths">
+
+        <div class="strengths-heading">
+          <span class="section-label">MIS ESPECIALIDADES</span>
+          <span class="strengths-count">04 ÁREAS</span>
+        </div>
+
+        @for (item of strengths; track item.number) {
+
+          <article class="strength-card">
+
+            <div class="strength-number">
+              {{ item.number }}
+            </div>
+
+            <div class="strength-content">
+
+              <h3>{{ item.title }}</h3>
+
+              <p>{{ item.description }}</p>
+
+              <span class="strength-technologies">
+                {{ item.technologies }}
+              </span>
+
+            </div>
+
+            <span class="strength-arrow">↗</span>
+
+          </article>
+
+        }
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

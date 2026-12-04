@@ -1,1 +1,108 @@
-<p>skills works!</p>
+<section class="section skills" id="habilidades">
+
+  <div class="container">
+
+    <div class="skills-header">
+
+      <span class="section-label">02 / HABILIDADES</span>
+
+      <h2 class="section-title">
+        Mi stack
+        <span class="text-gradient">tecnológico.</span>
+      </h2>
+
+      <p class="skills-subtitle">
+        Tecnologías, herramientas y conocimientos que utilizo
+        para desarrollar, mantener y desplegar soluciones de software.
+      </p>
+
+    </div>
+
+    <!-- Categorías tecnológicas -->
+
+    <div class="skills-grid">
+
+      @for (category of categories; track category.number) {
+
+        <article class="skill-card">
+
+          <div class="skill-card-header">
+
+            <span class="skill-icon">
+              {{ category.icon }}
+            </span>
+
+            <span class="skill-number">
+              {{ category.number }}
+            </span>
+
+          </div>
+
+          <h3>{{ category.title }}</h3>
+
+          <p>{{ category.description }}</p>
+
+          <div class="technology-list">
+
+            @for (technology of category.technologies; track technology) {
+
+              <span class="technology-tag">
+                {{ technology }}
+              </span>
+
+            }
+
+          </div>
+
+          <div class="skill-card-footer">
+            <span>TECHNOLOGY STACK</span>
+            <span>↗</span>
+          </div>
+
+        </article>
+
+      }
+
+    </div>
+
+    <!-- Flujo de trabajo -->
+
+    <div class="workflow-section">
+
+      <div class="workflow-header">
+
+        <div>
+          <span class="section-label">METODOLOGÍA</span>
+
+          <h3>Mi flujo de trabajo</h3>
+        </div>
+
+        <span class="workflow-label">DEVELOPMENT PROCESS</span>
+
+      </div>
+
+      <div class="workflow-grid">
+
+        @for (step of workflow; track step; let i = $index) {
+
+          <div class="workflow-item">
+
+            <span class="workflow-number">
+              0{{ i + 1 }}
+            </span>
+
+            <span class="workflow-name">
+              {{ step }}
+            </span>
+
+          </div>
+
+        }
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

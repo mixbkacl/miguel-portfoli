@@ -1,1 +1,108 @@
-<p>contact works!</p>
+<section class="section contact" id="contacto">
+
+  <div class="container">
+
+    <div class="contact-header">
+
+      <span class="section-label">05 / CONTACTO</span>
+
+      <h2 class="section-title">
+        ¿Trabajamos
+        <span class="text-gradient">juntos?</span>
+      </h2>
+
+      <p class="contact-subtitle">
+        Estoy abierto a conocer nuevas oportunidades profesionales,
+        colaborar en proyectos tecnológicos y conectar con personas
+        del mundo del desarrollo de software.
+      </p>
+
+    </div>
+
+    <div class="contact-layout">
+
+      <!-- Mensaje principal -->
+
+      <div class="contact-main">
+
+        <div class="contact-decoration">MT.</div>
+
+        <span class="contact-status">
+          <span class="status-dot"></span>
+          ABIERTO A NUEVAS OPORTUNIDADES
+        </span>
+
+        <h3>
+          Hagamos realidad
+          <span class="text-gradient">nuevas ideas.</span>
+        </h3>
+
+        <p>
+          Si buscas un desarrollador Full Stack para tu equipo,
+          tienes un proyecto en mente o simplemente quieres
+          intercambiar ideas, será un gusto conversar contigo.
+        </p>
+
+        <a
+          [href]="'mailto:' + email"
+          class="contact-primary-button">
+          Enviarme un correo
+          <span>↗</span>
+        </a>
+
+      </div>
+
+      <!-- Medios de contacto -->
+
+      <div class="contact-options">
+
+        <span class="contact-options-label">
+          ENCUÉNTRAME EN
+        </span>
+
+        @for (item of contacts; track item.title) {
+
+          <article class="contact-card">
+
+            <div class="contact-icon">
+              {{ item.icon }}
+            </div>
+
+            <div class="contact-info">
+
+              <h4>{{ item.title }}</h4>
+
+              <span class="contact-value">
+                {{ item.value }}
+              </span>
+
+              <p>{{ item.description }}</p>
+
+            </div>
+
+            <a
+              [href]="item.url"
+              target="_blank"
+              rel="noopener noreferrer"
+              [attr.aria-label]="item.label + ': ' + item.title"
+              class="contact-link">
+              ↗
+            </a>
+
+          </article>
+
+        }
+
+      </div>
+
+    </div>
+
+    <div class="contact-bottom">
+      <span>MÉXICO</span>
+      <span>DESARROLLO DE SOFTWARE · FULL STACK</span>
+      <span>DISPONIBLE PARA CONVERSAR</span>
+    </div>
+
+  </div>
+
+</section>
