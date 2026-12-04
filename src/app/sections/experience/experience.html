@@ -1,1 +1,154 @@
-<p>experience works!</p>
+<section class="section experience" id="experiencia">
+
+  <div class="container">
+
+    <div class="experience-header">
+
+      <span class="section-label">03 / EXPERIENCIA</span>
+
+      <h2 class="section-title">
+        Mi trayectoria
+        <span class="text-gradient">profesional.</span>
+      </h2>
+
+      <p class="experience-subtitle">
+        Experiencia desarrollando soluciones de software,
+        participando en proyectos empresariales y trabajando
+        con diferentes tecnologías.
+      </p>
+
+    </div>
+
+    <!-- Resumen de experiencia -->
+
+    <div class="experience-summary">
+
+      <div class="summary-number">
+        <strong>4</strong>
+        <span>AÑOS</span>
+      </div>
+
+      <div class="summary-content">
+        <h3>Experiencia en desarrollo de software</h3>
+        <p>
+          Desarrollo Full Stack, aplicaciones empresariales,
+          integración de servicios e infraestructura tecnológica.
+        </p>
+      </div>
+
+      <div class="summary-decoration">
+        <span>DEVELOPER</span>
+        <span>FULL STACK</span>
+      </div>
+
+    </div>
+
+    <!-- Línea de tiempo -->
+
+    <div class="timeline">
+
+      @for (item of experiences; track item.position) {
+
+        <article class="timeline-item">
+
+          <div class="timeline-marker">
+            <span></span>
+          </div>
+
+          <div class="timeline-card">
+
+            <div class="timeline-top">
+
+              <div>
+                <span class="timeline-period">
+                  {{ item.period }}
+                </span>
+
+                <h3>{{ item.position }}</h3>
+
+                <span class="timeline-company">
+                  {{ item.company }}
+                </span>
+              </div>
+
+              <span class="timeline-duration">
+                {{ item.duration }}
+              </span>
+
+            </div>
+
+            <p class="timeline-description">
+              {{ item.description }}
+            </p>
+
+            <div class="responsibilities">
+
+              <h4>Responsabilidades y actividades</h4>
+
+              @for (task of item.responsibilities; track task) {
+
+                <div class="responsibility">
+                  <span class="check-icon">✓</span>
+                  <span>{{ task }}</span>
+                </div>
+
+              }
+
+            </div>
+
+            <div class="timeline-technologies">
+
+              <h4>TECNOLOGÍAS UTILIZADAS</h4>
+
+              <div class="technology-list">
+
+                @for (tech of item.technologies; track tech) {
+                  <span>{{ tech }}</span>
+                }
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </article>
+
+      }
+
+    </div>
+
+    <!-- Experiencia técnica -->
+
+    <div class="achievements-section">
+
+      <div class="achievements-heading">
+        <span class="section-label">ÁREAS DE EXPERIENCIA</span>
+        <h3>¿En qué he trabajado?</h3>
+      </div>
+
+      <div class="achievements-grid">
+
+        @for (item of achievements; track item.number) {
+
+          <article class="achievement-card">
+
+            <span class="achievement-number">
+              {{ item.number }}
+            </span>
+
+            <h4>{{ item.title }}</h4>
+
+            <p>{{ item.description }}</p>
+
+          </article>
+
+        }
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

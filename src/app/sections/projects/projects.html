@@ -1,1 +1,109 @@
-<p>projects works!</p>
+<section class="section projects" id="proyectos">
+
+  <div class="container">
+
+    <div class="projects-header">
+
+      <div>
+        <span class="section-label">04 / PORTAFOLIO</span>
+
+        <h2 class="section-title">
+          Proyectos
+          <span class="text-gradient">destacados.</span>
+        </h2>
+
+        <p class="projects-subtitle">
+          Una muestra de mi experiencia profesional y proyectos
+          personales relacionados con el desarrollo de software
+          y la tecnología.
+        </p>
+      </div>
+
+      <div class="projects-counter">
+        <strong>03</strong>
+        <span>PROYECTOS</span>
+      </div>
+
+    </div>
+
+    <div class="projects-grid">
+
+      @for (project of projects; track project.number) {
+
+        <article
+          class="project-card"
+          [class.featured]="project.featured">
+
+          <div class="project-top">
+
+            <div class="project-icon">
+              {{ project.icon }}
+            </div>
+
+            <span class="project-number">
+              {{ project.number }}
+            </span>
+
+          </div>
+
+          <div class="project-category">
+            {{ project.category }}
+          </div>
+
+          <h3>{{ project.title }}</h3>
+
+          <p class="project-description">
+            {{ project.description }}
+          </p>
+
+          <div class="project-technologies">
+
+            @for (tech of project.technologies; track tech) {
+              <span>{{ tech }}</span>
+            }
+
+          </div>
+
+          <div class="project-footer">
+
+            <span class="project-type">
+              {{ project.type }}
+            </span>
+
+            @if (project.link) {
+              <a
+                [href]="project.link"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link">
+                {{ project.linkLabel }}
+                <span>↗</span>
+              </a>
+            } @else {
+              <span class="project-private">
+                Caso profesional
+                <span>↗</span>
+              </span>
+            }
+
+          </div>
+
+        </article>
+
+      }
+
+    </div>
+
+    <div class="projects-note">
+      <span class="note-icon">ⓘ</span>
+
+      <p>
+        Algunos proyectos corresponden a experiencia profesional
+        desarrollada para terceros. Por motivos de confidencialidad,
+        se presentan de forma descriptiva y sin información interna.
+      </p>
+    </div>
+
+  </div>
+
+</section>

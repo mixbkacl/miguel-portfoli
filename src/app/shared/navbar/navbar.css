@@ -1,3 +1,8 @@
+
+:host {
+  display: block;
+}
+
 .navbar {
   position: fixed;
   top: 0;
@@ -6,8 +11,10 @@
   height: 80px;
   z-index: 1000;
 
-  background: rgba(8, 13, 24, 0.85);
+  background: rgba(8, 13, 24, 0.92);
   backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
   border-bottom: 1px solid var(--border-color);
 }
 
@@ -22,10 +29,12 @@
 }
 
 .logo {
+  color: var(--text-primary);
   font-family: var(--font-heading);
   font-size: 1.8rem;
   font-weight: 700;
   letter-spacing: -2px;
+  text-decoration: none;
 }
 
 .logo span {
@@ -35,14 +44,15 @@
 nav {
   display: flex;
   align-items: center;
-  gap: 30px;
+  gap: 27px;
 }
 
 nav a {
   color: var(--text-secondary);
-  font-size: 0.85rem;
+  text-decoration: none;
+  font-size: 0.84rem;
   font-weight: 500;
-  transition: color 0.3s;
+  transition: color 0.3s ease;
 }
 
 nav a:hover {
@@ -54,22 +64,20 @@ nav .contact-link {
   border: 1px solid rgba(56, 189, 248, 0.4);
   padding: 9px 17px;
   border-radius: 7px;
+  transition: all 0.3s ease;
+}
+
+nav .contact-link:hover {
+  background: rgba(56, 189, 248, 0.1);
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
 }
 
 .language {
-  display: flex;
-  gap: 7px;
-  font-size: 0.8rem;
-  color: var(--text-secondary);
-}
-
-.language .selected {
   color: var(--color-primary);
+  font-size: 0.8rem;
   font-weight: 700;
-}
-
-.separator {
-  opacity: 0.4;
+  letter-spacing: 1px;
 }
 
 .menu-toggle {
@@ -78,6 +86,8 @@ nav .contact-link {
   border: none;
   flex-direction: column;
   gap: 5px;
+  padding: 10px;
+  cursor: pointer;
 }
 
 .menu-toggle span {
@@ -85,7 +95,10 @@ nav .contact-link {
   height: 2px;
   background: var(--text-primary);
   border-radius: 3px;
+  transition: transform 0.3s ease;
 }
+
+/* TABLETS Y MÓVILES */
 
 @media (max-width: 900px) {
   .menu-toggle {
@@ -104,7 +117,7 @@ nav .contact-link {
     gap: 0;
 
     padding: 15px 24px 25px;
-    background: #0d1525;
+    background: #111d30;
     border-bottom: 1px solid var(--border-color);
   }
 
@@ -123,5 +136,11 @@ nav .contact-link {
 
   .language {
     display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-container {
+    width: calc(100% - 32px);
   }
 }

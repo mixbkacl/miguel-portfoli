@@ -1,3 +1,4 @@
+
 import { Component } from '@angular/core';
 
 @Component({
@@ -8,6 +9,7 @@ import { Component } from '@angular/core';
   styleUrl: './navbar.css'
 })
 export class Navbar {
+
   menuOpen = false;
 
   toggleMenu(): void {
@@ -17,4 +19,5 @@ export class Navbar {
   closeMenu(): void {
     this.menuOpen = false;
   }
+
 }

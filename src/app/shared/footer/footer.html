@@ -1,1 +1,79 @@
-<p>footer works!</p>
+<footer class="footer">
+
+  <div class="container">
+
+    <div class="footer-main">
+
+      <!-- Marca personal -->
+
+      <div class="footer-brand">
+
+        <a href="#inicio" class="footer-logo">
+          MT<span>.</span>
+        </a>
+
+        <h3>Miguel Angel Terrazas Rangel</h3>
+
+        <p>
+          Full Stack Developer especializado en el desarrollo
+          de aplicaciones empresariales y soluciones tecnológicas.
+        </p>
+
+        <span class="footer-location">
+          MÉXICO · SOFTWARE DEVELOPER
+        </span>
+
+      </div>
+
+      <!-- Navegación -->
+
+      <div class="footer-navigation">
+
+        <h4>NAVEGACIÓN</h4>
+
+        @for (item of navigation; track item.url) {
+          <a [href]="item.url">
+            {{ item.label }}
+          </a>
+        }
+
+      </div>
+
+      <!-- Redes -->
+
+      <div class="footer-social">
+
+        <h4>CONÉCTATE</h4>
+
+        @for (social of socialLinks; track social.label) {
+
+          <a
+            [href]="social.url"
+            [attr.target]="social.label === 'Email' ? null : '_blank'"
+            rel="noopener noreferrer">
+            {{ social.label }}
+            <span>↗</span>
+          </a>
+
+        }
+
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+      <p>
+        © {{ currentYear }} Miguel Angel Terrazas Rangel.
+        Todos los derechos reservados.
+      </p>
+
+      <a href="#inicio" class="back-to-top">
+        Volver arriba ↑
+      </a>
+
+    </div>
+
+  </div>
+
+</footer>
