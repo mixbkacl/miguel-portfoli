@@ -4,7 +4,7 @@ name: Deploy Angular Portfolio to GitHub Pages
 on:
   push:
     branches:
-      - main
+      - verison1
   workflow_dispatch:
 
 permissions:
@@ -36,7 +36,7 @@ jobs:
       - name: Build Angular
         run: npm run build -- --configuration production --base-href /miguel-portfoli/
 
-      - name: Upload GitHub Pages artifact
+      - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist/miguel-portfolio/browser
